@@ -1,0 +1,16 @@
+{
+  "name": "link-crawler-sitemap",
+  "version": "1.0.0",
+  "description": "Parallel link crawler with 404 detection and XML sitemap generation",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": ["crawler", "sitemap", "cheerio"],
+  "license": "MIT",
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  }
+}
